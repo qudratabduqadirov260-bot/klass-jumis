@@ -1,0 +1,2 @@
+Abdiqadirov Qudrat
+english
